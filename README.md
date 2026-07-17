@@ -5,6 +5,9 @@
 **Location:** Navotas City, Philippines  
 **Mobile/Viber:** 09310344150  
 **Email:** markxyzl2l@gmail.com
+
+## 🚀 About Me
+A versatile and results-driven IT Professional with comprehensive experience spanning Level 1 Service Desk operations, hardware/software deployment, and system/field engineering. Proven track record of managing enterprise ticketing workflows (Jira), executing large-scale MacBook rollouts, maintaining critical network/CCTV infrastructure, and delivering high-quality, SLA-driven support for internal teams and corporate clients
 ## Work Experience
 ### Service Desk (Level 1) | **Asticom Technology Inc.*
 * Handled incoming tickets and service requests via email and self-service portals within defined SLAs.
